@@ -1,5 +1,4 @@
 # Погода
-https://www.figma.com/design/TcvA3v1uVfYpdbNBFd1L4p/4-API-%D1%81%D0%B0%D0%B9%D1%82%D0%B0---%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B?node-id=0-1&p=f&t=ag1xCorAtOzr7oJw-0
 Одностраничный сайт, который показывает текущую погоду в выбранном городе.
 
 ## Возможности
@@ -71,3 +70,9 @@ HTML, CSS, JavaScript без библиотек и фреймворков.
 
 ## Источник данных
 [Open-Meteo](https://open-meteo.com/)
+
+Figma:
+https://www.figma.com/design/TcvA3v1uVfYpdbNBFd1L4p/4-API-%D1%81%D0%B0%D0%B9%D1%82%D0%B0---%D0%BC%D0%B0%D0%BA%D0%B5%D1%82%D1%8B?node-id=0-1&p=f&t=ag1xCorAtOzr7oJw-0
+
+Google drive:
+https://docs.google.com/presentation/d/1uMN698vc1smhNb1D2tdN_sLgWQLx6TC8/edit?usp=drivesdk&ouid=102562005820949328505&rtpof=true&sd=true
