@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Погода</title>
+  <title>Weather</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌤️</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main class="card">
-    <h1>🌤️ Погода</h1>
+    <h1>Weather</h1>
 
     <form id="form">
-      <input id="city" type="text" placeholder="Город, например Бишкек" required>
-      <button type="submit">🔍 Найти</button>
+      <input id="city" type="text" placeholder="City, for example Bishkek" required>
+      <button type="submit">Submit</button>
     </form>
 
     <p id="status"></p>
@@ -25,7 +25,7 @@
       <p id="details"></p>
     </div>
 
-    <small>Данные: <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></small>
+    <small>From where: <a href="https://open-meteo.com/" target="_blank">Open-Meteo</a></small>
   </main>
 
   <script src="script.js"></script>
